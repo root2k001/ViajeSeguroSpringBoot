@@ -9,11 +9,9 @@ import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
 
+@Entity
+@Table(name="tb_ruta")
 public class Ruta {
-
-	@Entity
-	@Table(name="tb_ruta")
-	public class Rura{
 		
 		@Id
 		@GeneratedValue(strategy= GenerationType.IDENTITY)
@@ -38,7 +36,7 @@ private double precio;
 @Column(name="estado",nullable = false,length = 20)
 private String estado;
 
-public Rura() {
+public Ruta() {
 	super();
 }
 
@@ -94,7 +92,3 @@ public void setEstado(String estado) {
 
 		
 	}
-	
-	
-	
-}
